@@ -1,0 +1,22 @@
+header {
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+body {
+    font-family: cursive;
+    margin: 0;
+    padding: 0;
+    color: white;
+    background: radial-gradient(circle, #000000, #5c5c5c);
+    text-align: center;
+}
+ ::file-selector-button {
+    background-color: #ffd900;
+    color: #af9500;
+    padding: 10px 20px;
+    border: 2px solid #af9500;
+    cursor: pointer;
+    font-family: cursive;
+    border-radius: 20px;
+ }
